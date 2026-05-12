@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Интервью: Турнир «Мир Детства» 2026</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, Roboto, 'Helvetica Neue', sans-serif;
+            background: #f2f4f8;
+            padding: 20px;
+            color: #1f2a3e;
+        }
+
+        .post-card {
+            max-width: 850px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 32px;
+            overflow: hidden;
+            box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+        }
+
+        .hero-image {
+            width: 100%;
+            background: #e9eef3;
+            text-align: center;
+        }
+        .hero-image img {
+            width: 100%;
+            display: block;
+            object-fit: cover;
+            max-height: 400px;
+        }
+        .image-caption {
+            font-size: 13px;
+            color: #6c7a8e;
+            padding: 6px 20px 12px;
+            background: white;
+            text-align: center;
+            border-bottom: 1px solid #eef2f6;
+        }
+
+        .content {
+            padding: 24px 28px 36px;
+        }
+
+        .header-tag {
+            display: inline-block;
+            background: #e6f0ea;
+            padding: 4px 14px;
+            border-radius: 40px;
+            font-size: 12px;
+            font-weight: 600;
+            color: #1f7542;
+            margin-bottom: 16px;
+        }
+
+        h1 {
+            font-size: 28px;
+            line-height: 1.25;
+            margin-bottom: 8px;
+            color: #0f2f1f;
+        }
+
+        .sub {
+            font-size: 15px;
+            color: #4a5a72;
+            margin-bottom: 24px;
+            border-left: 3px solid #ff8c42;
+            padding-left: 14px;
+        }
+
+        .question-block {
+            margin-bottom: 28px;
+        }
+        .question {
+            font-weight: 700;
+            font-size: 18px;
+            color: #c4500a;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 8px;
+        }
+        .question::before {
+            content: "❓";
+            font-size: 20px;
+        }
+        .answer {
+            font-size: 16px;
+            line-height: 1.45;
+            color: #2c3a4b;
+            padding-left: 28px;
+            margin-bottom: 8px;
+        }
+
+        .sponsor-list {
+            background: #faf9f5;
+            border-radius: 24px;
+            padding: 18px 20px;
+            margin: 24px 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .sponsor-item {
+            font-weight: 500;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            background: white;
+            padding: 5px 12px;
+            border-radius: 60px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+            font-size: 14px;
+        }
+        .sponsor-item a {
+            text-decoration: none;
+            color: #1f7542;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .sponsor-item a:hover {
+            text-decoration: underline;
+        }
+
+        .link-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin: 28px 0 20px;
+        }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #1f7542;
+            color: white;
+            text-decoration: none;
+            padding: 12px 24px;
+            border-radius: 60px;
+            font-weight: 600;
+            transition: 0.2s;
+            font-size: 15px;
+        }
+        .btn-secondary {
+            background: #ff8c42;
+        }
+        .btn-secondary:hover {
+            background: #e07a2e;
+        }
+        .btn:hover {
+            transform: translateY(-2px);
+            background: #0f552f;
+        }
+
+        .info-note {
+            font-size: 14px;
+            background: #eef4fa;
+            border-radius: 20px;
+            padding: 14px 18px;
+            margin-top: 20px;
+            color: #2c4c3b;
+            text-align: center;
+        }
+
+        hr {
+            margin: 16px 0;
+            border: none;
+            border-top: 1px solid #e0e7ed;
+        }
+
+        .footer-date {
+            text-align: center;
+            margin-top: 25px;
+            font-weight: 600;
+            color: #ff8c42;
+            font-size: 15px;
+        }
+
+        @media (max-width: 550px) {
+            .content {
+                padding: 20px;
+            }
+            h1 {
+                font-size: 24px;
+            }
+            .question {
+                font-size: 16px;
+            }
+            .btn {
+                padding: 10px 18px;
+                font-size: 13px;
+            }
+        }
+    </style>
+</head>
+<body>
+<div class="post-card">
+    <!-- ЗДЕСЬ ВСТАВЬТЕ СВОЮ КАРТИНКУ: замените src на путь к вашему файлу -->
+    <div class="hero-image">
+        <img src="https://placehold.co/1200x600/FFDCA8/8B5A2B?text=%D0%9C%D0%B8%D1%80+%D0%94%D0%B5%D1%82%D1%81%D1%82%D0%B2%D0%B0+2026" alt="Турнир Мир Детства">
+        <div class="image-caption">🎉 Турнир «Мир Детства» 30–31 мая | Котельники</div>
+    </div>
+
+    <div class="content">
+        <div class="header-tag">🇷🇺 Федерация го Московской области</div>
+        <h1>Интервью с директором турнира «Мир Детства» Натальей Шальневой</h1>
+        <div class="sub">В преддверии IV турнира (30–31 мая, Котельники) Наталья ответила на главные вопросы</div>
+
+        <div class="question-block">
+            <div class="question">Почему турнир приурочен ко Дню защиты детей?</div>
+            <div class="answer">→ Чтобы создать праздник, завершить май ярким аккордом и подарить детям ощущение, что их мир — поле возможностей.</div>
+        </div>
+
+        <div class="question-block">
+            <div class="question">Почему сменили место на Котельники?</div>
+            <div class="answer">→ Чтобы познакомить гостей с географией Подмосковья. Котельники — город, выросший прямо у МКАД.</div>
+        </div>
+
+        <div class="question-block">
+            <div class="question">Почему в этом году турнир не этап Кубка России?</div>
+            <div class="answer">→ Решили дать себе и участникам свободу. В 2026 году — фестивальный формат: игра, радость, общение без жёсткого регламента.</div>
+        </div>
+
+        <div class="question-block">
+            <div class="question">Что с призами и спонсорами?</div>
+            <div class="answer">
+                → «Мега Белая Дача» предоставила площадку «Культура на высоте». Денежный фонд — от «А7 Холдинг». Призы от Timati Karting и Memoriz.
+            </div>
+        </div>
+
+        <div class="question-block">
+            <div class="question">Какая социальная поддержка в этом году?</div>
+            <div class="answer">→ Акция <strong>«Свяжи тепло на Добро.ру»</strong>: вяжут и передают игрушки в детские дома и больницы. Родительский комитет связал мишек-обереги для ветеранов и участников СВО на фестивале «Классика Победы. Время героев».</div>
+        </div>
+
+        <div class="question-block">
+            <div class="question">Что сказать тем, кто ещё не зарегистрировался?</div>
+            <div class="answer">→ Го — это не про выигрыш, а про путь. Приезжайте за праздником, общением и «культурой на высоте».</div>
+        </div>
+
+        <!-- Блок спонсоров с активными ссылками -->
+        <div class="sponsor-list">
+            <div class="sponsor-item">
+                <a href="https://mega.ru/belaya_dacha/" target="_blank" rel="noopener noreferrer">🏬 Мега Белая Дача</a>
+            </div>
+            <div class="sponsor-item">
+                <!-- У А7 Холдинга ссылки нет — просто текст -->
+                🏢 А7 Холдинг
+            </div>
+            <div class="sponsor-item">
+                <a href="https://timatikarting.ru/" target="_blank" rel="noopener noreferrer">🏎️ Timati Karting</a>
+            </div>
+            <div class="sponsor-item">
+                <a href="https://mega.ru/shops/70246/belaya_dacha/" target="_blank" rel="noopener noreferrer">🎁 Memoriz</a>
+            </div>
+        </div>
+
+        <!-- Кнопки-ссылки -->
+        <div class="link-buttons">
+            <a href="https://gofederation.ru/blogs/posts/804101832" target="_blank" class="btn">📖 Читать полное интервью</a>
+            <a href="https://gofederation.ru/tournaments/24406972/register" target="_blank" class="btn btn-secondary">✅ Регистрация на турнир</a>
+        </div>
+
+        <div class="info-note">
+            🔥 30–31 мая ждём всех в Котельниках!<br>
+            Участвуйте в розыгрышах «Свяжи тепло», следите за новостями федерации.
+        </div>
+
+        <hr>
+        <div class="footer-date">
+            #МирДетства #ФедерацияГоМосковскойОбласти#Турнир2026
+        </div>
+    </div>
+</div>
+</body>
+</html>
